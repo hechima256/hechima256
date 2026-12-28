@@ -6,16 +6,21 @@
 
 ### About
 
-ソフトウェアエンジニアです。最近は建築図面を扱うシステムを作っています。
-その前は株式分析のWebアプリを作っていました。
-
-これまでの仕事は[ポートフォリオ](https://portfolio-hechimas-projects.vercel.app)に載せています。
-
-- フロントエンド: TypeScript, React
-- バックエンド: Node.js, FastAPI
-- インフラ: AWS, Docker
+ソフトウェアエンジニアです。仕事では建築図面を扱うシステム、個人では囲碁のサイトやAIを作っています。
+以前は株式分析のWebアプリを作っていました。
 
 趣味は将棋で、三段です。
+
+### 作っているもの
+
+- **[純碁オンライン](https://jungo-online.vercel.app)** (TypeScript, Next.js)<br>
+  石の数だけで勝ち負けが決まるシンプルな囲碁「純碁」を、スマホのブラウザで遊べるサイトです。自分が囲碁を知ろうとしたとき「囲むってなに？いつ終わるの？」で一度やめたので、そこでつまずかないように作っています。
+- **OshieGo** (Python, Rust)<br>
+  9路盤の囲碁AIです。[TamaGo](https://github.com/kobanium/TamaGo)をもとに開発していて、CGFオープン2026では16プログラム中6位でした。
+- **[jungo](https://github.com/hechima256/jungo)** (TypeScript)<br>
+  純碁のルールを実装したライブラリです。npmで公開しています。
+
+これまでの仕事は[ポートフォリオ](https://portfolio-hechimas-projects.vercel.app)に載せています。
 
 ### Stats
 
