@@ -6,12 +6,14 @@
 
 ### About
 
-ソフトウェアエンジニアです。Webアプリの開発をしています。
+ソフトウェアエンジニアです。最近は建築図面を扱うシステムを作っています。
+その前は株式分析のWebアプリを作っていました。
+
 これまでの仕事は[ポートフォリオ](https://portfolio-hechimas-projects.vercel.app)に載せています。
 
 - フロントエンド: TypeScript, React
 - バックエンド: Node.js, FastAPI
-- インフラ: AWS (ECS/Fargate, Lambda, API Gateway, DynamoDB, S3, SQS), Docker
+- インフラ: AWS, Docker
 
 趣味は将棋で、三段です。
 
