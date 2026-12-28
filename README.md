@@ -3,20 +3,21 @@
 <a href="https://github.com/hechima256"><img src="https://komarev.com/ghpvc/?username=hechima256&style=flat-square&color=211F22" alt="GitHub PV"></a>
 <a href="https://github.com/hechima256"><img src="https://img.shields.io/github/followers/hechima256?label=follow&logo=github&style=flat-square&color=211F22" alt="GitHub Followers"></a>
 <a href="https://zenn.dev/hechima?tab=scraps"><img src="https://badgen.org/img/zenn/hechima/scraps?style=flat-square&cache=86400" alt="Zenn Scraps"></a>
-<a href="https://atcoder.jp/users/hechima?contestType=algo"><img src="https://badgen.org/img/atcoder/hechima/rating/algorithm?style=flat-square&cache=86400" alt="AtCoder Rating"></a>
 
 ### About
 
-電気通信大学でコンピュータサイエンスを学んだあと、事業会社でWebアプリケーションの開発をしていました。
-現在は業務委託でソフトウェア開発をしながら、自身の体験から生まれた課題を解決するプロダクトで起業する準備をしています。
+ソフトウェアエンジニアです。業務委託で開発をしながら、起業の準備をしています。
+作りたいのは、自分が実際に困ったことを解決するプロダクトです。
 
-- **Frontend**: TypeScript, React
-- **Backend**: Node.js, FastAPI
-- **Cloud / Infra**: AWS (ECS/Fargate, Lambda, API Gateway, DynamoDB, S3, SQS), Docker
+以前は事業会社でWebアプリを作っていました。大学は電気通信大学で、専攻はコンピュータサイエンスです。
 
-趣味は将棋です（三段）。
+- フロントエンド: TypeScript, React
+- バックエンド: Node.js, FastAPI
+- インフラ: AWS (ECS/Fargate, Lambda, API Gateway, DynamoDB, S3, SQS), Docker
 
-経歴やこれまでのプロジェクトは [ポートフォリオ](https://portfolio-hechimas-projects.vercel.app) にまとめています。
+これまでの仕事は[ポートフォリオ](https://portfolio-hechimas-projects.vercel.app)に載せています。
+
+趣味は将棋で、三段です。
 
 ### Stats
 
