@@ -6,14 +6,12 @@
 
 ### About
 
-ソフトウェアエンジニアです。
-以前は事業会社でWebアプリを作っていました。大学は電気通信大学で、専攻はコンピュータサイエンスです。
+ソフトウェアエンジニアです。Webアプリの開発をしています。
+これまでの仕事は[ポートフォリオ](https://portfolio-hechimas-projects.vercel.app)に載せています。
 
 - フロントエンド: TypeScript, React
 - バックエンド: Node.js, FastAPI
 - インフラ: AWS (ECS/Fargate, Lambda, API Gateway, DynamoDB, S3, SQS), Docker
-
-これまでの仕事は[ポートフォリオ](https://portfolio-hechimas-projects.vercel.app)に載せています。
 
 趣味は将棋で、三段です。
 
