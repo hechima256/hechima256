@@ -13,7 +13,7 @@
 
 ### 作っているもの
 
-- **[純碁オンライン](https://jungo-online.vercel.app)** (TypeScript, Next.js)<br>
+- **[純碁オンライン](https://jungo.mineboard.net)** (TypeScript, Next.js)<br>
   石の数だけで勝ち負けが決まるシンプルな囲碁「純碁」を、スマホのブラウザで遊べるサイトです。自分が囲碁を知ろうとしたとき「囲むってなに？いつ終わるの？」で一度やめたので、そこでつまずかないように作っています。
 - **OshieGo** (Python, Rust)<br>
   9路盤の囲碁AIです。[TamaGo](https://github.com/kobanium/TamaGo)をもとに開発していて、CGFオープン2026では16プログラム中6位でした。
